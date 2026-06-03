@@ -6,38 +6,38 @@
       "type": "incidente",
       "description": "El módulo de facturación no genera el PDF correctamente.",
       "status": "asignado",
-      "technicianId": 2,
-      "technicianName": "Carlos Técnico",
+      "technicianId": 3,
+      "technicianName": "María Técnica",
       "clientId": 4,
       "clientName": "Juan Cliente",
       "createdAt": "2025-06-01T10:00:00.000Z",
-      "updatedAt": "2025-06-01T12:00:00.000Z"
+      "updatedAt": "2026-06-03T20:29:27.748Z"
     },
     {
       "id": 2,
       "title": "Solicitud de nuevo usuario",
       "type": "requerimiento",
       "description": "Se necesita crear un nuevo usuario en el sistema CRM.",
-      "status": "en proceso",
-      "technicianId": 3,
-      "technicianName": "María Técnica",
+      "status": "asignado",
+      "technicianId": 2,
+      "technicianName": "Carlos Técnico",
       "clientId": 4,
       "clientName": "Juan Cliente",
       "createdAt": "2025-06-01T11:00:00.000Z",
-      "updatedAt": "2025-06-01T11:30:00.000Z"
+      "updatedAt": "2026-06-03T20:26:08.096Z"
     },
     {
-      "id": 3,
-      "title": "Lentitud en la red",
-      "type": "soporte",
-      "description": "Los equipos del área contable tienen lentitud en la conexión.",
-      "status": "pendiente",
-      "technicianId": null,
-      "technicianName": null,
-      "clientId": 4,
-      "clientName": "Juan Cliente",
-      "createdAt": "2025-06-02T08:00:00.000Z",
-      "updatedAt": "2025-06-02T08:00:00.000Z"
+      "title": "base de datos",
+      "type": "requerimiento",
+      "description": "conexion",
+      "status": "asignado",
+      "technicianId": 2,
+      "technicianName": "Carlos Técnico",
+      "clientId": 1,
+      "clientName": "Admin Principal",
+      "createdAt": "2026-06-03T20:46:30.605Z",
+      "updatedAt": "2026-06-03T20:46:30.605Z",
+      "id": 3
     }
   ],
   "technicians": [
