@@ -83,6 +83,72 @@ export async function renderAdminPanel() {
                 <strong>Para completar:</strong> implementar tabla de tickets con filtros,
                 asignación de técnico y cambio de estado desde esta vista.
             </div>
+        <table class="table text-center">
+            <thead>
+                <tr>
+                <th scope="col">tickets</th>
+                <th scope="col">Nombre</th>
+                <th scope="col">Tipo</th>
+                <th scope="col" class="text-center">Estado</th>
+                <th scope="col">Cliente</th>
+                <th scope="col">Asignacion / tecnicos</th>
+                <th scope="col" colspan="2" class="w-10 text-center">Acciones</th>
+                </tr>
+            </thead>
+            <tbody class="table-group-divider">
+                <tr>
+                    <th scope="row">1</th>
+                    <td>Mark</td>
+                    <td>Otto</td>
+                    <td>
+                            <select class="form-select" id="floatingSelectGrid">
+                            <option selected>Selecion de estado</option>
+                            <option value="1">Pendiente</option>
+                            <option value="2">en proceso</option>
+                            <option value="3">solucionado</option>
+                        </select>
+                    </td>
+                        <td>Doe</td>
+                      <td>Doe</td>
+                       <td><button type="button" class="btn btn-outline-primary">Editar</button></td>
+                       <td><button type="button" class="btn btn-outline-danger">Eliminar</button></td>
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td>Jacob</td>
+                    <td>Thornton</td>
+                    <td style="width:20%">
+                           <select class="form-select" id="floatingSelectGrid">
+                            <option selected>Selecion de estado</option>
+                            <option value="1">Pendiente</option>
+                            <option value="2">en proceso</option>
+                            <option value="3">solucionado</option>
+                        </select>
+                    </td>
+                        <td>Doe</td>
+                        <td>Doe</td>
+                       <td><button type="button" class="btn btn-outline-primary">Editar</button></td>
+                       <td><button type="button" class="btn btn-outline-danger">Eliminar</button></td>
+                </tr>
+                <tr>
+                    <th scope="row">3</th>
+                    <td>John</td>
+                    <td>Doe</td>
+                    <td>
+                           <select class="form-select" id="floatingSelectGrid">
+                            <option selected>Selecion de estado</option>
+                            <option value="1">Pendiente</option>
+                            <option value="2">en proceso</option>
+                            <option value="3">solucionado</option>
+                        </select>
+                    </td>
+                     <td>Doe</td>
+                      <td>Doe</td>
+                       <td><button type="button" class="btn btn-outline-primary">Editar</button></td>
+                       <td><button type="button" class="btn btn-outline-danger">Eliminar</button></td>
+                </tr>
+            </tbody>
+        </table>
         `;
 
     } catch (error) {
