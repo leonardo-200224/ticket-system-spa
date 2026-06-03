@@ -61,3 +61,8 @@ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:
     .app-navbar { height: auto; flex-direction: column; gap: .5rem; padding: .75rem 1rem; }
     .app-navbar nav { display: flex; flex-wrap: wrap; gap: .5rem; }
 }
+
+.Cmb_role{
+    border: none;
+    border-radius: 10px;
+}
