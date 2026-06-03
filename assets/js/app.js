@@ -10,9 +10,8 @@
  *   4. Resetear el timer de inactividad con cada interacción del usuario
  */
 
-import { router }              from './router.js';
+import { router }  from './router.js';
 import { resetInactivityTimer, getSession } from './services/authService.js';
-
 /* ── Función de navegación SPA ── */
 export function navigateTo(url) {
     history.pushState(null, null, url);
