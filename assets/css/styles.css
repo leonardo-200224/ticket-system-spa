@@ -1,0 +1,63 @@
+/* =============================================
+   styles.css  –  Estilos globales TicketSystem
+   ============================================= */
+
+/* ---- Variables de color ---- */
+:root {
+    --color-primary:   #0d6efd;
+    --color-secondary: #6c757d;
+    --color-success:   #198754;
+    --color-danger:    #dc3545;
+    --color-warning:   #ffc107;
+    --color-bg:        #f4f6f9;
+    --color-sidebar:   #1e2a3a;
+    --color-text:      #212529;
+}
+
+/* ---- Reset básico ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--color-bg); color: var(--color-text); }
+
+/* ---- Navbar ---- */
+.app-navbar {
+    background: var(--color-sidebar);
+    color: #fff;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+.app-navbar .brand { font-size: 1.25rem; font-weight: 700; color: #fff; text-decoration: none; }
+.app-navbar nav a  { color: rgba(255,255,255,.8); text-decoration: none; margin-left: 1.25rem; font-size: .9rem; transition: color .2s; }
+.app-navbar nav a:hover { color: #fff; }
+.app-navbar .btn-logout { background: transparent; border: 1px solid rgba(255,255,255,.4); color: #fff; padding: .3rem .9rem; border-radius: 4px; cursor: pointer; font-size: .85rem; transition: all .2s; }
+.app-navbar .btn-logout:hover { background: rgba(255,255,255,.15); }
+
+/* ---- Tarjetas de ticket ---- */
+.ticket-card { background: #fff; border-radius: 8px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); border-left: 4px solid var(--color-primary); transition: box-shadow .2s; }
+.ticket-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.13); }
+.ticket-card .ticket-title { font-weight: 600; font-size: 1rem; }
+.ticket-card .ticket-meta  { font-size: .82rem; color: var(--color-secondary); margin-top: .3rem; }
+
+/* ---- Badges de estado ---- */
+.badge-pendiente  { background: #e9ecef; color: #495057; }
+.badge-en-proceso { background: #fff3cd; color: #856404; }
+.badge-asignado   { background: #cfe2ff; color: #084298; }
+.badge-solucionado{ background: #d1e7dd; color: #0a3622; }
+.badge-cerrado    { background: #f8d7da; color: #842029; }
+
+/* ---- Formularios ---- */
+.form-card { background: #fff; border-radius: 10px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,.09); max-width: 520px; margin: 2rem auto; }
+.form-card h2 { margin-bottom: 1.5rem; font-size: 1.4rem; }
+
+/* ---- Mensajes de acceso denegado ---- */
+.access-denied { text-align: center; padding: 4rem 2rem; }
+.access-denied .icon { font-size: 4rem; color: var(--color-danger); }
+
+/* ---- Responsive ---- */
+@media (max-width: 576px) {
+    .app-navbar { height: auto; flex-direction: column; gap: .5rem; padding: .75rem 1rem; }
+    .app-navbar nav { display: flex; flex-wrap: wrap; gap: .5rem; }
+}

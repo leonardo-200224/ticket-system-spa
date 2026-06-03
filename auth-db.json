@@ -1,0 +1,45 @@
+{
+  "roles": [
+    { "id": 1, "name": "admin",    "label": "Administrador" },
+    { "id": 2, "name": "tecnico",  "label": "Técnico" },
+    { "id": 3, "name": "cliente",  "label": "Cliente" }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Principal",
+      "email": "admin@tickets.com",
+      "password": "admin123",
+      "roleId": 1,
+      "role": "admin",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Técnico",
+      "email": "carlos@tickets.com",
+      "password": "tecnico123",
+      "roleId": 2,
+      "role": "tecnico",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "María Técnica",
+      "email": "maria@tickets.com",
+      "password": "tecnico123",
+      "roleId": 2,
+      "role": "tecnico",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Juan Cliente",
+      "email": "juan@cliente.com",
+      "password": "cliente123",
+      "roleId": 3,
+      "role": "cliente",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    }
+  ]
+}

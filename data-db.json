@@ -1,0 +1,57 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "title": "Error en facturación",
+      "type": "incidente",
+      "description": "El módulo de facturación no genera el PDF correctamente.",
+      "status": "asignado",
+      "technicianId": 2,
+      "technicianName": "Carlos Técnico",
+      "clientId": 4,
+      "clientName": "Juan Cliente",
+      "createdAt": "2025-06-01T10:00:00.000Z",
+      "updatedAt": "2025-06-01T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Solicitud de nuevo usuario",
+      "type": "requerimiento",
+      "description": "Se necesita crear un nuevo usuario en el sistema CRM.",
+      "status": "en proceso",
+      "technicianId": 3,
+      "technicianName": "María Técnica",
+      "clientId": 4,
+      "clientName": "Juan Cliente",
+      "createdAt": "2025-06-01T11:00:00.000Z",
+      "updatedAt": "2025-06-01T11:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Lentitud en la red",
+      "type": "soporte",
+      "description": "Los equipos del área contable tienen lentitud en la conexión.",
+      "status": "pendiente",
+      "technicianId": null,
+      "technicianName": null,
+      "clientId": 4,
+      "clientName": "Juan Cliente",
+      "createdAt": "2025-06-02T08:00:00.000Z",
+      "updatedAt": "2025-06-02T08:00:00.000Z"
+    }
+  ],
+  "technicians": [
+    {
+      "id": 2,
+      "name": "Carlos Técnico",
+      "email": "carlos@tickets.com",
+      "userId": 2
+    },
+    {
+      "id": 3,
+      "name": "María Técnica",
+      "email": "maria@tickets.com",
+      "userId": 3
+    }
+  ]
+}
